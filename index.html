@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João's Phone API</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h2 class="header-title-small">João's Hot Gadgets</h2>
+
+        <button class="button">SIGN UP</button>
+    </header>
+
+    <main class="main">
+        <div class="main-hero">
+            <h1 class="main-title">Apple Iphone 13 Pro Max</h1>
+            <p class="main-subtitle">There are many variations of Apple, Oppo and Samsung products available, but the majority
+            have suffered alteration in some form, via phone customization.</p>
+            <button class="button">BUY NOW</button>
+        </div>
+        
+        <div class="main-images">
+            <img src="images/cellphones.png" alt="Multiple Cellphones" class="side-image">
+            <img src="images/cellphones.png" alt="Multiple Cellphones" class="main-image">
+            <img src="images/cellphones.png" alt="Multiple Cellphones" class="side-image">
+        </div>
+
+        <div class="search">
+            <h2 class="search-title">Search Your Phone</h2>
+            <div class="search-set">
+                <input type="search" placeholder="e.g. oppo, samsung, iphone" class="search-bar" id="search-bar">
+                <button class="button" id="search-button">SEARCH</button>
+            </div>
+
+            <div class="loader" id="loader">
+                <p class="loader-content-text">Searching Phones...</p>
+                <div class="spinner" id="spinner"></div>
+            </div>
+
+            <div class="results"></div>
+            <button class="button" id="show-all-button">SHOW ALL</button>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <a href="#"><i class="fa-brands fa-hashtag"></i></a>
+        <p class="footer-message">Hot Gadgets BD</p>
+        <p class="footer-message">Providing reliable tech items since 1994</p> 
+        <p class="footer-copyright">Copyright © 2026 - All right reserved</p>
+        <div class="footer-brands">
+            <a href="https://x.com/?lang=en"><i class="fa-brands fa-twitter"></i></a>
+            <a href="https://www.youtube.com/"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://www.facebook.com/?locale=en"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+    </footer>
+    
+    <script src="plist.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
